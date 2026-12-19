@@ -1,6 +1,8 @@
+[English](README.md) | [简体中文](README.zh-CN.md) | [العربية](README.ar.md)
+
 # Hi, I'm Raymond Hu 👋
 
-**Python Data Automation Engineer** — I turn messy PDFs, public websites, and broken CSV/Excel files into clean, styled spreadsheets and tested Python pipelines.
+**Python Data Automation Engineer** — I turn messy PDFs, public websites, APIs, and broken CSV/Excel files into clean, styled spreadsheets and tested Python pipelines.
 
 [![Live Interactive Portfolio](https://img.shields.io/badge/Live_Interactive_Demos-mrhusiling.github.io-059669?style=for-the-badge)](https://mrhusiling.github.io)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/mrhusiling)
@@ -22,6 +24,8 @@ Try all three client-side data pipelines directly in your browser (no installati
 ---
 
 ## Services & Showcase Repositories Index
+
+> Each repository includes a visual **Before → After** screenshot, animated CLI-to-Excel **GIF demo**, Mermaid pipeline diagram, core code highlights, and automated **English / 中文 / العربية** documentation.
 
 | Service Area | Showcase Repository | Key Capabilities | CI Status |
 | :--- | :--- | :--- | :--- |
